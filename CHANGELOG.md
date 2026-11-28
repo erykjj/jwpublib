@@ -31,10 +31,14 @@
   - Danish, English, French, Italian, Polish, Portuguese, Spanish, Ukrainian
 - **VED**: Vine's *Expository Dictionary of New Testament Words* (8.1)
   - English
-- **Vst3**: VεrSεt (3.1)
+- **Vst3**: VεrSεt (3.2)
   - English, French, Italian, Polish, Portuguese, Spanish
 
 ____
+## Vst3 v3.2 (2026-11-28)
+
+- added 30 more sets
+
 ## BRS v12.3 (2026-11-28)
 
 - more chronological schedule adjustments
