@@ -2,7 +2,7 @@
 
 ## Legend
 
-- **BaM**: Who Wants to Be a Missionary? (8.0)
+- **BaM**: Who Wants to Be a Missionary? (8.1)
   - Cebuano, Chinese (Simplified Mandarin), Danish, Dutch, English, Ewe, French, Italian, Polish, Portuguese, Romanian, Russian, Spanish, Swedish, Tagalog, Ukrainian
 - **BRS**: Bible Reading Schedules (12.3)
   - Cebuano, Chinese (Simplified Mandarin), Danish, Dutch, English, Ewe, French, German, Hungarian, Indonesian, Italian, Korean, Polish, Portuguese, Romanian, Russian, Spanish, Swedish, Tagalog, Ukrainian
@@ -35,6 +35,11 @@
   - English, French, Italian, Polish, Portuguese, Spanish
 
 ____
+## BaM v8.1 (2026-11-28)
+
+- added more scriptures
+  - 150 new (reshuffled) games (you should clear your completion history)
+
 ## Vst3 v3.2 (2026-11-28)
 
 - added 30 more sets
