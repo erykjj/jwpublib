@@ -4,7 +4,7 @@
 
 - **BaM**: Who Wants to Be a Missionary? (8.0)
   - Cebuano, Chinese (Simplified Mandarin), Danish, Dutch, English, Ewe, French, Italian, Polish, Portuguese, Romanian, Russian, Spanish, Swedish, Tagalog, Ukrainian
-- **BRS**: Bible Reading Schedules (12.2)
+- **BRS**: Bible Reading Schedules (12.3)
   - Cebuano, Chinese (Simplified Mandarin), Danish, Dutch, English, Ewe, French, German, Hungarian, Indonesian, Italian, Korean, Polish, Portuguese, Romanian, Russian, Spanish, Swedish, Tagalog, Ukrainian
 - **Cnc**: NWT Concordance (8.0)
   - English, French, Italian, Polish, Portuguese, Spanish
@@ -35,6 +35,10 @@
   - English, French, Italian, Polish, Portuguese, Spanish
 
 ____
+## BRS v12.3 (2026-11-28)
+
+- more chronological schedule adjustments
+
 ## TBH v15.3 (2026-11-02)
 
 - minor corrections
